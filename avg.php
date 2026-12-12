@@ -10,6 +10,6 @@ function srednia($a, $b) {
 }
 
 function srednia_wazona($a, $b, $wagaA, $wagaB) {
-    return ($a * $wagaA + $b * $wagaB) / ($wagaA + $wagaB);
+    return ($a7 * $wagaA + $b8 * $wagaB) / ($wagaA + $wagaB);
 }
 ?>
